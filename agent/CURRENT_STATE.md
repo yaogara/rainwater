@@ -1,17 +1,17 @@
 # Current Project State — Rainwater Directory
-**Last Updated**: November 28, 2026
+**Last Updated**: December 1, 2026
 **Production Domain**: [https://rainwaterdirectory.com/](https://rainwaterdirectory.com/)
 
 ## Production and measurement
 
-- Latest deployment `06cc01b` (Nov 28, RW-015 contractor verification: 7 contractors verified across Boerne TX, Amarillo TX, Bulverde TX) is live on production. All release gates passed; public verification confirms HTTP 200 on `/`, `/calculator/`, `/sitemap-index.xml`, and `/robots.txt`.
-- Finalized GSC **byProperty** data for October 30–November 26, 2026: **8 impressions, 0 clicks, 0% CTR, average position 24.75**. The single query/page row remains sparse; do not extrapolate from partial row sums.
-- Plausible latest 30-day summary (Nov 28 snapshot): **16 visitors, 51 pageviews, 50% bounce rate, 92s average visit duration**.
+- Latest deployment `b010595` (Dec 1, monthly review) is live on production. All release gates passed; public verification confirms HTTP 200 on `/`, `/calculator/`, `/sitemap-index.xml`, and `/robots.txt`.
+- Finalized GSC **byProperty** data for November 3–30, 2026: **8 impressions, 0 clicks, 0% CTR, average position 31.0**. Two consecutive 28-day periods (Oct 30–Nov 26 and Nov 3–Nov 30) each show 8 impressions, 0 clicks. The single query/page row remains sparse; do not extrapolate from partial row sums.
+- Plausible latest 30-day summary (Dec 2 snapshot): **13 visitors, 47 pageviews, 46% bounce rate, 110s average visit duration**. Zero custom intent events (installer clicks, calculator completions, equipment guide visits) recorded in current window.
 - Eight Astro redirect routes (2 legacy blog redirects + 6 cleaned-up malformed city redirects) are static HTTP 200 pages with meta refresh and `noindex` canonicals. They must not be reported as server-side 301 redirects.
 
 ## Data and publication safety
 
-- Inventory: **164 contractor records across 122 city hubs and 31 states** (18 claim-level source-verified contractor records: 4 Austin TX, 7 Tucson AZ, 3 Boerne TX, 2 Amarillo TX, 2 Bulverde TX; 146 remaining with source-review-pending status). The UI labels unverified records as source review pending, does not display unsupported ratings as verified, and does not emit `LocalBusiness` schema until entity evidence is verified. Use `scripts/contractor_tool.py verify` to clear records systematically.
+- Inventory: **164 contractor records across 122 city hubs and 31 states** (28 claim-level source-verified contractor records: 4 Austin TX, 7 Tucson AZ, 3 Boerne TX, 2 Amarillo TX, 2 Bulverde TX, 6 Dripping Springs TX, 2 Fort Worth TX, 1 Arlington TX, 1 Fredericksburg TX; 136 remaining with source-review-pending status). The UI labels unverified records as source review pending, does not display unsupported ratings as verified, and does not emit `LocalBusiness` schema until entity evidence is verified. Use `scripts/contractor_tool.py verify` to clear records systematically.
 - Blog articles: **11 / 11** guides carry verified primary-source backing (`sourceStatus: "verified"` in frontmatter), replacing the previous hardcoded `"Source review in progress"` banner; all 7 previously thin articles (~227–417 words) and `/calculator/` were upgraded on November 22, 2026.
 - State legal summaries render only when a verified official-guidance record is attached; unsupported state pages disclose that source review is pending.
 - `data/sources/incentives.json` tracks 5 verified primary sources: Austin Water rebate, Texas TWDB guidance, SoCal Water$mart, Puerto Rico Ley 91-2024, and Tucson Water Rainwater Harvesting Rebate.
@@ -30,9 +30,9 @@
 
 ## Active work
 
-- Execute `RW-011`–`RW-020` in `data/seo/opportunities.csv` across Hermes cycles to clear `"Source review pending"` contractor records (`Texas: 50`, `California: 41`, `Arizona: 11`) and state legal notices via primary sources. RW-015 (Texas multi-hub verification) made progress with 7 contractors verified in Boerne, Amarillo, Bulverde.
+- Execute `RW-011`–`RW-020` in `data/seo/opportunities.csv` across Hermes cycles to clear `"Source review pending"` contractor records (`Texas: 50`, `California: 41`, `Arizona: 11`) and state legal notices via primary sources. RW-015 (Texas multi-hub verification) made progress with 17 contractors verified across Boerne, Amarillo, Bulverde, Dripping Springs, Fort Worth, Arlington, Fredericksburg; 4 hubs remain (San Marcos, San Antonio, Houston, Wimberley).
 - Measure post-release performance of upgraded blog guides (`11/11` verified), `/calculator/`, and state pages via daily GSC and Plausible snapshots, and monitor `pr-ley91-2024-rainwater-harvesting` (`bvirtualogp.pr.gov` currently returning connection refused from Hetzner).
 
 ## Monetization decision gate
 
-Review the first pilot only after two consecutive 28-day periods each reach at least 300 non-branded clicks and 30 relevant intent actions. Choose between consent-based installer introductions and disclosed equipment referrals using observed demand and available partners. Organic contractor ordering remains independent of payment.
+Review the first pilot only after two consecutive 28-day periods each reach at least 300 non-branded clicks and 30 relevant intent actions. Choose between consent-based installer introductions and disclosed equipment referrals using observed demand and available partners. Organic contractor ordering remains independent of payment. **Gate status (Dec 1): NOT MET — two consecutive periods at 0 clicks, 0 intent actions each.**

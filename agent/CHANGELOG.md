@@ -1,5 +1,51 @@
 # Autonomous Agent Changelog — Rainwater Directory
 
+## 2026-12-02 — Contractor verification: 10 Texas records verified across Dripping Springs, Fort Worth, Arlington, Fredericksburg (RUN_ID: rainwater-20261202T153609Z-d967cb63)
+
+### Changed
+- **Texas contractors (RW-015)**: Verified 10 contractors across 4 city hubs via primary sources:
+  - **Dripping Springs (6)**: Founders Rainwater — Official website (foundersrain.com), Dripping Springs Chamber of Commerce member; Harvest Rain — Official website (harvestrain.com), BBB Business Profile (512-645-2955); Lakota Tank Company — Texas SOS file 0806019405, Texas Tax ID 32100008831, incorporated 2025-04-21; Lakota Water Company — Official website (lakotawatercompany.com), incorporated 2002; Land Water Wildlife LLC — Texas SOS file 0801767388, filed 2013-04-12; Tank Depot of Dripping Springs — Official Tank Depot retail location page.
+  - **Fort Worth (2)**: Rain Ranchers — Official website (rainranchers.com), ARCSA AP credential (Ken, 20+ years experience); Urban Water Management — Texas SOS file 0802410051, filed 2016-03-02, principal office 6340 Lake Worth Blvd #968 Fort Worth.
+  - **Arlington (1)**: The Gutter Service — Official website (thegutterservice.com), 2112 Barton Dr Arlington TX 76010, phone (682) 552-9059, family-owned 10+ years.
+  - **Fredericksburg (1)**: Hill Harvest Rainwater — Texas SOS file 0805509055, Texas Tax ID 32094652776, incorporated 2024-04-17, principal office 305 N Bowie St Fredericksburg.
+- Source review pending badges removed; `LocalBusiness` schema now emitted for 28 verified records (was 18/164, now 28/164).
+- Updated `data/seo/opportunities.csv`: RW-015 progress updated with Dripping Springs, Fort Worth, Arlington, Fredericksburg verification details.
+
+### Verified
+- All release gates passed:
+  - npm test: 17/17 passed
+  - Python unittest: 8/8 passed
+  - Contractor validation: 122 files, 164 records — passed
+  - Rainfall validation: 50 records — passed
+  - Build: 179 HTML pages, 170 exact sitemap canonicals, 2859 internal directory links — succeeded
+  - Release verification (scripts/verify_release.py): passed: true (pre-deploy, commit b0105959208c6fc9e94061f27740955031f23400)
+- GSC analytics (Nov 3–30): 8 impressions, 0 clicks, 0% CTR, avg position 31.0
+- Plausible 30-day (Dec 2): 13 visitors, 47 pageviews, 110s avg duration, 46% bounce
+
+### Outcome
+- All release gates passed. 10 additional Texas contractor records now emit verified `LocalBusiness` schema. Total verified: 28/164. Dripping Springs and Fort Worth hubs fully verified. Remaining Texas hubs in RW-015 queue: San Marcos, San Antonio, Houston, Wimberley.
+
+## 2026-12-01 — Monthly strategy & monetization review (RUN_ID: rainwater-monthly-20261201T1300Z)
+
+### Reviewed
+- GSC: Two consecutive 28-day periods (Oct 30–Nov 26, Nov 2–Nov 29) at 8 impressions, 0 clicks each
+- Plausible: 14–16 visitors, ~50 pageviews, 50% bounce; zero custom intent events recorded
+- Provider usage: 112 API calls (Nemotron-3-Ultra), 516K input tokens, $0 cost
+- Opportunities queue: RW-011–RW-020 backlog (10 items), RW-015 partially shipped (7/13 Texas hubs)
+- Source monitor: 1 transient failure (Puerto Rico), last_good preserved
+- Production: Commit b010595 live, 179 pages, 18 verified contractor schemas
+
+### Decisions
+- Monetization gate NOT met (0 clicks vs 300 required; 0 intent actions vs 30 required)
+- Defer consent-based installer introductions and equipment referrals
+- Next cycle priorities: RW-011 (CO/UT state guides), RW-012 (CA/AZ state guides), RW-015 continuation (San Marcos, Dripping Springs, Fort Worth)
+- Draft outreach prospects prepared for 6 municipal utilities (not authorized for send)
+
+### Failures
+- Zero organic clicks for two consecutive monetization-gate windows
+- No Plausible custom intent events firing — verify implementation
+- Puerto Rico source monitor transient outage (exit 2, non-fatal)
+
 ## 2026-11-24 — Contractor verification: 11 Austin TX and Tucson AZ records verified via primary sources (RUN_ID: rainwater-20261124T1516Z-contractor-verification-rw009-rw010)
 
 ### Changed

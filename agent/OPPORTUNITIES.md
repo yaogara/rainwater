@@ -8,7 +8,7 @@
 - Query/page detail contains **39 rows, 53 summed row impressions, and zero clicks**. These partial rows are useful for discovering specific queries, but their sums are not property totals.
 - Page-only detail: legality guide 10 impressions at position 19.4; Tucson 13 impressions across slash variants; Austin 8 at position 38.75. The Puerto Rico query has 6 impressions at position 10.33. These are sparse observations, not stable rankings or grounds for mass expansion.
 - Plausible's rolling 30-day summary: 37 visitors, 53 views, one Google visitor.
-- Current inventory: **164 contractor records, 122 city hubs, 31 represented states**. Texas has 50 records in 27 hubs; California has 41 in 30 hubs. **11 source-verified records (4 Austin, 7 Tucson)**; 153 pending. Source-review verification (`RW-011`–`RW-020`) is the primary active backlog.
+- Current inventory: **164 contractor records, 122 city hubs, 31 represented states**. Texas has 50 records in 27 hubs; California has 41 in 30 hubs. **28 source-verified records (4 Austin, 7 Tucson, 3 Boerne, 2 Amarillo, 2 Bulverde, 6 Dripping Springs, 2 Fort Worth, 1 Arlington, 1 Fredericksburg)**; 136 pending. Source-review verification (`RW-011`–`RW-020`) is the primary active backlog.
 
 ## Four-day selection and release
 
