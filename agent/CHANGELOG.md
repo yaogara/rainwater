@@ -1,5 +1,35 @@
 # Autonomous Agent Changelog — Rainwater Directory
 
+## 2026-12-06 — Contractor verification: 9 Texas records verified across Houston, Grand Prairie, Ingram, Lorena, Luling, Melissa, Midland, Robinson (RUN_ID: cron-1b0395cb)
+
+### Changed
+- **Texas contractors (RW-015)**: Verified 9 contractors across 8 city hubs via primary Texas SOS/Comptroller sources:
+  - **Houston (1)**: Broussard Water Management Products — Texas SOS file 0804132736, filed 2021-06-30 (Bizapedia)
+  - **Grand Prairie (1)**: Carver Sales, Inc. — Texas SOS file 0128803400, filed 1993-10-14, In Existence (Bizapedia)
+  - **Ingram (1)**: TX Rainwater Systems & Legacy Water Storage — Texas SOS file 0805504284, filed 2024-04-11, Active (texas-biz.com)
+  - **Lorena (1)**: Gutter Titan Seamless Gutters — Texas SOS file 0805135989, filed 2023-06-29, In Existence (Bizapedia)
+  - **Luling (1)**: Olympic Rainwater — Texas Comptroller taxpayer 32091642804, SOS file 0805225021 (texas-biz.com / opengovus.com)
+  - **Melissa (1)**: Enviro-Logix Industries LLC — Texas SOS file 0802410083, filed 2016-03-09, Active (texas-biz.com)
+  - **Midland (2)**: Sims Plastics — Texas Comptroller taxpayer 17521288336, business start 1990-04-23 (eochats.tech); Water Runner LLC — Texas SOS file 0805139713, filed 2023-07-05, In Existence (Bizapedia)
+  - **Robinson (1)**: Aqua Werx Seamless Gutters — Texas SOS file 0802200094, filed 2015-04-22, Active (texas-biz.com)
+- Source review pending badges removed; `LocalBusiness` schema now emitted for 37 verified records (was 28/164, now 37/164).
+- Updated `data/seo/opportunities.csv`: RW-015 progress updated with 9 newly verified contractors.
+
+### Verified
+- All release gates passed:
+  - npm test: 17/17 passed
+  - Python unittest: 8/8 passed
+  - Contractor validation: 122 files, 164 records — passed
+  - Rainfall validation: 50 records — passed
+  - Build: 171 HTML pages, 170 exact sitemap canonicals, 2859 internal directory links — succeeded
+  - Release verification (scripts/verify_release.py): passed: true (pre-deploy, commit 3c1c586)
+  - Production verification (scripts/verify_release.py --production): passed: true (commit 2bfcb0a live on rainwaterdirectory.com)
+- GSC analytics (Nov 7–Dec 4): 8 impressions, 0 clicks, 0% CTR, avg position 27.1
+- Plausible 30-day (Dec 6): 10 visitors, 42 pageviews, 142s avg duration, 50% bounce
+
+### Outcome
+- All release gates passed. Push to GitHub succeeded via registered deploy key. GitHub Pages CI deployed commit 2bfcb0a. Public verification confirms HTTP 200 on all canonical endpoints. 37 contractor records now emit verified `LocalBusiness` schema. Remaining unverified: 127 records across 114 hubs. Remaining Texas hubs in RW-015 queue: San Marcos, San Antonio, Houston (1 remaining), Wimberley.
+
 ## 2026-12-02 — Contractor verification: 10 Texas records verified across Dripping Springs, Fort Worth, Arlington, Fredericksburg (RUN_ID: rainwater-20261202T153609Z-d967cb63)
 
 ### Changed
