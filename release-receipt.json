@@ -10,12 +10,12 @@
     "robots_present": true,
     "sitemap_present": true,
     "state_policy_pages_checked": 31,
-    "verified_entity_schemas": 28,
+    "verified_entity_schemas": 37,
     "verified_review_schemas": 5
   },
-  "commit": "b0105959208c6fc9e94061f27740955031f23400",
+  "commit": "3c1c5861695359e269fa7f765bde3504baf19858",
   "failures": [],
-  "generated_at": "2026-12-02T15:40:15.661468+00:00",
+  "generated_at": "2026-12-06T15:49:23.124067+00:00",
   "passed": true,
   "schema_version": 1
 }
