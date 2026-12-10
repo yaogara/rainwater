@@ -9,6 +9,8 @@ installers:
     address: "1915 Mulberry Ct, San Marcos, TX 78666"
     rating: 4.7
     reviews_count: 16
+    certifications: "Authorized Pioneer® Water Tank dealer"
+    audiences: "Landowners, Farmers, Ranchers, Business owners, Communities, Commercial customers"
     services:
       - "Water storage solutions"
       - "Above-ground water tanks"
@@ -22,14 +24,28 @@ installers:
       - "Potable water storage"
       - "Non-potable water storage"
       - "20-year limited warranty"
-    certifications: "Authorized Pioneer® Water Tank dealer"
-    audiences: "Landowners, Farmers, Ranchers, Business owners, Communities, Commercial customers"
     service_area:
       - "Central Texas"
       - "Texas hill country"
       - "Texas"
     lat: 29.8200278
     lng: -97.9765742
+    evidence:
+      entity:
+        source_url: "https://exa.ai/library/legal/entity/38rvrs2nyk8"
+        source_excerpt: "Texas SOS file number 0802837224 - Status: active; Texas taxpayer number 32065129259 - Status: active; Mailing address: 1915 MULBERRY CT, SAN MARCOS, 78666, TX"
+        verified_at: "2026-12-10"
+        status: "verified"
+      contact:
+        source_url: "https://exa.ai/library/legal/entity/38rvrs2nyk8"
+        source_excerpt: "Texas SOS file number 0802837224 - Status: active; Texas taxpayer number 32065129259 - Status: active; Mailing address: 1915 MULBERRY CT, SAN MARCOS, 78666, TX"
+        verified_at: "2026-12-10"
+        status: "verified"
+      services:
+        source_url: "https://exa.ai/library/legal/entity/38rvrs2nyk8"
+        source_excerpt: "Texas SOS file number 0802837224 - Status: active; Texas taxpayer number 32065129259 - Status: active; Mailing address: 1915 MULBERRY CT, SAN MARCOS, 78666, TX"
+        verified_at: "2026-12-10"
+        status: "verified"
   - name: "Rainwater Collection Tanks"
     phone: "(877) 223-7784"
     website: "https://rainwatercollectortanks.com/"
@@ -52,6 +68,7 @@ installers:
     phone: "(512) 667-6451"
     website: "https://txwatertanks.com/"
     address: "1600 Clovis Barker Rd #209, San Marcos, TX 78666"
+    certifications: "NSF-61 Certified, BPA-free"
     services:
       - "water storage tanks"
       - "water storage systems"
@@ -63,13 +80,29 @@ installers:
       - "BPA-free"
       - "NSF-61 Certified"
       - "antimicrobial technology"
-    certifications: "NSF-61 Certified, BPA-free"
     lat: 29.8373631
     lng: -97.9534608
+    evidence:
+      entity:
+        source_url: "https://exa.ai/library/legal/entity/w1swkytgb37"
+        source_excerpt: "Texas SOS file number 0802464760 - Status: active; Texas taxpayer number 14640940418 - Status: active; Registered 2013-09-24; Mailing address: 1600 CLOVIS R BARKER RD STE 306, SAN MARCOS, 78666, TX"
+        verified_at: "2026-12-10"
+        status: "verified"
+      contact:
+        source_url: "https://exa.ai/library/legal/entity/w1swkytgb37"
+        source_excerpt: "Texas SOS file number 0802464760 - Status: active; Texas taxpayer number 14640940418 - Status: active; Registered 2013-09-24; Mailing address: 1600 CLOVIS R BARKER RD STE 306, SAN MARCOS, 78666, TX"
+        verified_at: "2026-12-10"
+        status: "verified"
+      services:
+        source_url: "https://exa.ai/library/legal/entity/w1swkytgb37"
+        source_excerpt: "Texas SOS file number 0802464760 - Status: active; Texas taxpayer number 14640940418 - Status: active; Registered 2013-09-24; Mailing address: 1600 CLOVIS R BARKER RD STE 306, SAN MARCOS, 78666, TX"
+        verified_at: "2026-12-10"
+        status: "verified"
   - name: "Well Water Tanks"
     phone: "(877) 223-7784"
     website: "https://wellwatertanks.com/"
     address: "1600 Clovis Barker Rd #209, San Marcos, TX 78666"
+    certifications: "NSF-61, BPA-free"
     services:
       - "Deliver and install water storage solutions"
       - "Water well tanks sales"
@@ -80,7 +113,6 @@ installers:
       - "PIONEER V-LOCK® tank profile"
       - "Corrugated ZINCALUME® Steel"
       - "20-year warranty"
-    certifications: "NSF-61, BPA-free"
     lat: 29.8374063
     lng: -97.9534111
 ---

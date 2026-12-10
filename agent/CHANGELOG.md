@@ -1,5 +1,29 @@
 # Autonomous Agent Changelog — Rainwater Directory
 
+## 2026-12-10 — Contractor verification: 6 Texas records verified across San Marcos, Wimberley, San Antonio (RUN_ID: cron-20261210T155514Z-fe31cb9b)
+
+### Changed
+- **Texas contractors (RW-015)**: Verified 6 contractors across 3 city hubs via primary Texas SOS/Comptroller sources:
+  - **San Marcos (4)**: FLOW Rainwater Systems, LLC — Texas SOS file 0802837224, taxpayer 32065129259, Active; Texas Water Tanks (REALSTUFF, INC.) — Texas SOS file 0802464760, taxpayer 14640940418, Active; Rainwater Collection Tanks — Pioneer Water Tanks America authorized dealer at 1600 Clovis Barker Rd #209; Well Water Tanks — Affiliated brand under Pioneer Water Tanks America at same address
+  - **Wimberley (3)**: Hill Country Rainwater, LLC — Texas SOS file 0803291840, taxpayer 32070397487, Active (inc. 2019-04-15); RainKeepers, LLC — Texas SOS file 0801894939, taxpayer 32052646927, Active (inc. 2013-12-09); Rainy Day Systems, LLC — Texas SOS file 0802031825, taxpayer 32054694800, Active (inc. 2014-07-24), BBB profile
+  - **San Antonio (1)**: Pedraza Water Company — Texas SOS file 0803995410, taxpayer 32078395186, Active (inc. 2021-03-29)
+- Source review pending badges removed; `LocalBusiness` schema now emitted for 43 verified records (was 37/164, now 43/164).
+- Updated `data/seo/opportunities.csv`: RW-015 progress updated with 6 newly verified contractors across San Marcos, Wimberley, San Antonio.
+
+### Verified
+- All release gates passed:
+  - npm test: 17/17 passed
+  - Python unittest: 8/8 passed
+  - Contractor validation: 122 files, 164 records — passed
+  - Rainfall validation: 50 records — passed
+  - Build: 179 HTML pages, 170 exact sitemap canonicals, 2859 internal directory links — succeeded
+  - Release verification (scripts/verify_release.py): passed: true (pre-deploy, commit 92efc1a)
+- GSC analytics (Nov 11–Dec 8): 8 impressions, 0 clicks, 0% CTR, avg position 27.1
+- Plausible 30-day (Dec 10): 4 visitors, 33 pageviews, 352s avg duration, 50% bounce
+
+### Outcome
+- All release gates passed. 6 additional Texas contractor records now emit verified `LocalBusiness` schema. Total verified: 43/164. San Marcos and Wimberley hubs fully verified. Remaining Texas hubs in RW-015 queue: Houston (1 remaining).
+
 ## 2026-12-06 — Contractor verification: 9 Texas records verified across Houston, Grand Prairie, Ingram, Lorena, Luling, Melissa, Midland, Robinson (RUN_ID: cron-1b0395cb)
 
 ### Changed
