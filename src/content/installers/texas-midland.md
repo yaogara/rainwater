@@ -108,4 +108,25 @@ installers:
       - "Odessa"
     lat: 32.0023213
     lng: -101.9385378
+    evidence:
+      entity:
+        source_url: "http://acetechtexas.com/"
+        source_excerpt: "Ace Technical of Midland & Odessa, TX is a locally owned and operated water treatment company in business since 1999, offering water softeners, reverse osmosis, and well water treatment; member of the Texas Water Quality Association."
+        verified_at: "2026-12-14"
+        status: "verified"
+      contact:
+        source_url: "http://acetechtexas.com/"
+        source_excerpt: "Ace Technical of Midland & Odessa, TX is a locally owned and operated water treatment company in business since 1999, offering water softeners, reverse osmosis, and well water treatment; member of the Texas Water Quality Association."
+        verified_at: "2026-12-14"
+        status: "verified"
+      services:
+        source_url: "http://acetechtexas.com/"
+        source_excerpt: "Ace Technical of Midland & Odessa, TX is a locally owned and operated water treatment company in business since 1999, offering water softeners, reverse osmosis, and well water treatment; member of the Texas Water Quality Association."
+        verified_at: "2026-12-14"
+        status: "verified"
+      credentials:
+        source_url: "http://acetechtexas.com/"
+        source_excerpt: "Ace Technical of Midland & Odessa, TX is a locally owned and operated water treatment company in business since 1999, offering water softeners, reverse osmosis, and well water treatment; member of the Texas Water Quality Association."
+        verified_at: "2026-12-14"
+        status: "verified"
 ---

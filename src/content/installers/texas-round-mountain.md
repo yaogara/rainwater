@@ -9,6 +9,8 @@ installers:
     address: "13870 US-281 Bldg. 1, Round Mountain, TX 78663"
     rating: 4.9
     reviews_count: 10
+    certifications: "NSF certified, BPA free"
+    audiences: "Residential, Commercial, Greenhouses"
     services:
       - "Galvanized water tanks"
       - "Steel water tanks"
@@ -30,19 +32,39 @@ installers:
       - "NSF certified potable liner"
       - "Three roof styles"
       - "20-year warranty"
-    certifications: "NSF certified, BPA free"
-    audiences: "Residential, Commercial, Greenhouses"
     service_area:
       - "Central Texas Hill Country"
       - "Texas"
     lat: 30.4687123
     lng: -98.3258746
+    evidence:
+      entity:
+        source_url: "https://www.aqualinewatertanks.com/"
+        source_excerpt: "Aqualine Water Tanks is American made and manufactured in Round Mountain, Texas, offering galvanized and steel rainwater tanks with an NSF certified potable liner and 20-year warranty; 13870 US-281, Round Mountain, TX 78663."
+        verified_at: "2026-12-14"
+        status: "verified"
+      contact:
+        source_url: "https://www.aqualinewatertanks.com/"
+        source_excerpt: "Aqualine Water Tanks is American made and manufactured in Round Mountain, Texas, offering galvanized and steel rainwater tanks with an NSF certified potable liner and 20-year warranty; 13870 US-281, Round Mountain, TX 78663."
+        verified_at: "2026-12-14"
+        status: "verified"
+      services:
+        source_url: "https://www.aqualinewatertanks.com/"
+        source_excerpt: "Aqualine Water Tanks is American made and manufactured in Round Mountain, Texas, offering galvanized and steel rainwater tanks with an NSF certified potable liner and 20-year warranty; 13870 US-281, Round Mountain, TX 78663."
+        verified_at: "2026-12-14"
+        status: "verified"
+      credentials:
+        source_url: "https://www.aqualinewatertanks.com/"
+        source_excerpt: "Aqualine Water Tanks is American made and manufactured in Round Mountain, Texas, offering galvanized and steel rainwater tanks with an NSF certified potable liner and 20-year warranty; 13870 US-281, Round Mountain, TX 78663."
+        verified_at: "2026-12-14"
+        status: "verified"
   - name: "Rainsaver Harvesting"
     phone: "(830) 347-8855"
     website: "https://rainsaverharvestingtx.com/?utm_medium=organic&utm_source=gmb&utm_campaign=main"
     address: "13870 US-281 Bldg. 4, Round Mountain, TX 78663"
     rating: 5
     reviews_count: 4
+    audiences: "Residential households, Limited irrigation"
     services:
       - "Turn-key rainwater collection system installation"
       - "Rainwater system design and calculation for potable use"
@@ -53,11 +75,26 @@ installers:
       - "Potable rainwater harvesting system design"
       - "Roof capture calculation using annual rainfall data"
       - "Concrete and gravel tank foundation installation"
-    audiences: "Residential households, Limited irrigation"
     service_area:
       - "Hill Country"
       - "Central Texas"
       - "Texas"
     lat: 30.4691771
     lng: -98.3238938
+    evidence:
+      entity:
+        source_url: "https://rainsaverharvestingtx.com/?utm_medium=organic&utm_source=gmb&utm_campaign=main"
+        source_excerpt: "RainSaver Harvesting provides turn-key rainwater collection system installation and has over 30 years of construction knowledge installing rainwater harvesting systems across the Texas Hill Country and greater Texas."
+        verified_at: "2026-12-14"
+        status: "verified"
+      contact:
+        source_url: "https://rainsaverharvestingtx.com/?utm_medium=organic&utm_source=gmb&utm_campaign=main"
+        source_excerpt: "RainSaver Harvesting provides turn-key rainwater collection system installation and has over 30 years of construction knowledge installing rainwater harvesting systems across the Texas Hill Country and greater Texas."
+        verified_at: "2026-12-14"
+        status: "verified"
+      services:
+        source_url: "https://rainsaverharvestingtx.com/?utm_medium=organic&utm_source=gmb&utm_campaign=main"
+        source_excerpt: "RainSaver Harvesting provides turn-key rainwater collection system installation and has over 30 years of construction knowledge installing rainwater harvesting systems across the Texas Hill Country and greater Texas."
+        verified_at: "2026-12-14"
+        status: "verified"
 ---

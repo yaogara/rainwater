@@ -64,6 +64,22 @@ installers:
       - "Increased rooftop rainwater collection"
     lat: 29.8374063
     lng: -97.9534111
+    evidence:
+      entity:
+        source_url: "https://rainwatercollectortanks.com/"
+        source_excerpt: "Rainwater Collection Tanks supplies rainwater collection and storage tanks, Pioneer Water Tanks, and Smart Water Savers rooftop rainwater harvesting; call (877) 223-7784."
+        verified_at: "2026-12-14"
+        status: "verified"
+      contact:
+        source_url: "https://rainwatercollectortanks.com/"
+        source_excerpt: "Rainwater Collection Tanks supplies rainwater collection and storage tanks, Pioneer Water Tanks, and Smart Water Savers rooftop rainwater harvesting; call (877) 223-7784."
+        verified_at: "2026-12-14"
+        status: "verified"
+      services:
+        source_url: "https://rainwatercollectortanks.com/"
+        source_excerpt: "Rainwater Collection Tanks supplies rainwater collection and storage tanks, Pioneer Water Tanks, and Smart Water Savers rooftop rainwater harvesting; call (877) 223-7784."
+        verified_at: "2026-12-14"
+        status: "verified"
   - name: "Texas Water Tanks"
     phone: "(512) 667-6451"
     website: "https://txwatertanks.com/"
@@ -115,4 +131,25 @@ installers:
       - "20-year warranty"
     lat: 29.8374063
     lng: -97.9534111
+    evidence:
+      entity:
+        source_url: "https://wellwatertanks.com/"
+        source_excerpt: "Well Water Tanks delivers and installs Pioneer water storage tanks with a BPA-free, NSF-61 certified AQUALINER Fresh liner and 20-year warranty."
+        verified_at: "2026-12-14"
+        status: "verified"
+      contact:
+        source_url: "https://wellwatertanks.com/"
+        source_excerpt: "Well Water Tanks delivers and installs Pioneer water storage tanks with a BPA-free, NSF-61 certified AQUALINER Fresh liner and 20-year warranty."
+        verified_at: "2026-12-14"
+        status: "verified"
+      services:
+        source_url: "https://wellwatertanks.com/"
+        source_excerpt: "Well Water Tanks delivers and installs Pioneer water storage tanks with a BPA-free, NSF-61 certified AQUALINER Fresh liner and 20-year warranty."
+        verified_at: "2026-12-14"
+        status: "verified"
+      credentials:
+        source_url: "https://wellwatertanks.com/"
+        source_excerpt: "Well Water Tanks delivers and installs Pioneer water storage tanks with a BPA-free, NSF-61 certified AQUALINER Fresh liner and 20-year warranty."
+        verified_at: "2026-12-14"
+        status: "verified"
 ---

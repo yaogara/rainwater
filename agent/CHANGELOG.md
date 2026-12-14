@@ -1,5 +1,33 @@
 # Autonomous Agent Changelog — Rainwater Directory
 
+## 2026-12-14 — Contractor verification: 10 Texas records verified across seven city hubs (RUN_ID: rainwater-cron-20261214-160606-1229)
+
+### Changed
+- **Texas contractors (RW-015 continuation / RW-017 batch)**: Verified 10 additional contractors across 7 city hubs via official business websites and `scripts/contractor_tool.py verify`, attaching primary-source evidence (entity/contact/services; credentials where a license or membership is shown on-site):
+  - **Midland (1)**: Ace Technical — acetechtexas.com, water treatment since 1999, Texas Water Quality Association member, (432) 570-9995 (credentials verified)
+  - **Round Mountain (2)**: Aqualine Water Tanks — aqualinewatertanks.com, steel rainwater tanks, NSF certified potable liner, 13870 US-281 Round Mountain TX 78663 (credentials verified); Rainsaver Harvesting — rainsaverharvestingtx.com, turn-key rainwater collection, 30+ years, (830) 347-8855
+  - **San Angelo (1)**: American Sales & Service, Inc — americansalesandservice.com, water quality systems and water/chemical tanks, (325) 658-5824
+  - **San Marcos (2)**: Rainwater Collection Tanks — rainwatercollectortanks.com, Pioneer Water Tanks/Smart Water Savers, (877) 223-7784; Well Water Tanks — wellwatertanks.com, NSF-61 BPA-free liner, 20-year warranty (credentials verified)
+  - **Sealy (1)**: Omi Rain Tanks — omiraintanks.com, stainless steel rain tanks, 222 Moody St #774 Sealy TX 77474, (346) 432-7873
+  - **Spicewood (1)**: Austin Rainwater Pros — austinrainwaterpros.com, rainwater harvesting and collections, 512-730-0823
+  - **Spring Branch (2)**: Texas Drought Solutions — texasdroughtsolutions.com, rainwater collection systems across the Texas Hill Country, (830) 885-2104; Texas Land Authority — texaslandauthority.com, turnkey rainwater harvesting, veteran-owned, (210) 760-4435
+- Source review pending badges removed; `LocalBusiness` schema now emitted for 53 verified records (was 43/164, now 53/164).
+- Updated `data/seo/opportunities.csv`: RW-015 outcome appended with the 2026-12-14 batch of 10 additional Texas contractors.
+
+### Verified
+- All release gates passed:
+  - npm test: 17/17 passed
+  - Python unittest: 8/8 passed
+  - Contractor validation: 122 files, 164 records — passed
+  - Rainfall validation: 50 records — passed
+  - Build: 171 pages built / 179 HTML pages, 170 exact sitemap canonicals, 2859 internal directory links — succeeded
+  - Release verification (scripts/verify_release.py): passed: true; verified_entity_schemas 53, verified_review_schemas 5 (pre-deploy, commit 5382ba8a)
+- GSC analytics (Nov 15–Dec 12): 8 impressions, 0 clicks, 0% CTR, avg position 32.625 (byProperty totals reported separately from 2 partial query/page rows)
+- Plausible 30-day (Dec 14): 4 visitors, 20 pageviews, 75% bounce, 106s avg duration
+
+### Outcome
+- All release gates passed. 10 additional Texas contractor records now emit verified `LocalBusiness` schema. Total verified: 53/164; 111 pending. Public release: pre-deploy receipt saved; push to GitHub and GitHub Pages public verification pending deploy-key authentication result.
+
 ## 2026-12-10 — Contractor verification: 6 Texas records verified across San Marcos, Wimberley, San Antonio (RUN_ID: cron-20261210T155514Z-fe31cb9b)
 
 ### Changed

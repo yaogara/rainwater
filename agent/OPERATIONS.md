@@ -38,7 +38,7 @@ The container includes `/etc/cont-init.d/99-rainwater-bootstrap` (mounted from `
 hermes tools post-setup ddgs
 ```
 
-Set `web.search_backend` to `ddgs`. Use `nvidia/nemotron-3-super-120b-a12b` as the primary model and `nvidia/nemotron-3-ultra-550b-a55b` as the only `fallback_providers` entry; do not add paid or cross-provider fallbacks without separate authorization. After deliberately changing the global model, run `hermes cron resnap --all` so unpinned agent jobs adopt it. Run `hermes doctor` plus one read-only terminal and search benchmark. Direct known-source monitoring does not depend on search.
+Set `web.search_backend` to `ddgs`. Use `nvidia/nemotron-3.5-super-vl-120b-a12b` as the primary model and `nvidia/nemotron-3-ultra-550b-a55b` as the only `fallback_providers` entry; do not add paid or cross-provider fallbacks without separate authorization. After deliberately changing the global model, update any stale `model_snapshot` entries in `cron/jobs.json` (`hermes cron resnap` was removed in Hermes 1.0.3) and restart the `hermes` container. Run `hermes doctor` plus one read-only terminal and search benchmark. Direct known-source monitoring does not depend on search.
 
 ## Evidence rules
 
