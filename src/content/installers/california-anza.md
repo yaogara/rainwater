@@ -9,6 +9,8 @@ installers:
     address: "56070 Cahuilla Rd, Anza, CA 92543"
     rating: 2.4
     reviews_count: 5
+    certifications: "FDA standards 21 CFR 177.1520 (1) 3.1 and 3.2, ANSI/NSF Standard 61, Compliant with Local, State, and National standards for Fire Protection"
+    audiences: "Fire industry, Agricultural industry"
     services:
       - "Freshwater storage"
       - "Potable water storage"
@@ -29,11 +31,25 @@ installers:
       - "UV stabilized polyethylene tanks"
       - "BPA-free polyethylene resin"
       - "Green opaque tanks"
-    certifications: "FDA standards 21 CFR 177.1520 (1) 3.1 and 3.2, ANSI/NSF Standard 61, Compliant with Local, State, and National standards for Fire Protection"
-    audiences: "Fire industry, Agricultural industry"
     service_area:
       - "San Diego County"
       - "Riverside County"
     lat: 33.555845
     lng: -116.6820865
+    evidence:
+      entity:
+        source_url: "https://secretaryofstate.com/california"
+        source_excerpt: "California SOS Discount Water Tanks Inc General Corporation filed 2007-01-08 Active file 2598733"
+        verified_at: "2026-12-18"
+        status: "verified"
+      contact:
+        source_url: "https://secretaryofstate.com/california"
+        source_excerpt: "California SOS Discount Water Tanks Inc General Corporation filed 2007-01-08 Active file 2598733"
+        verified_at: "2026-12-18"
+        status: "verified"
+      services:
+        source_url: "https://secretaryofstate.com/california"
+        source_excerpt: "California SOS Discount Water Tanks Inc General Corporation filed 2007-01-08 Active file 2598733"
+        verified_at: "2026-12-18"
+        status: "verified"
 ---

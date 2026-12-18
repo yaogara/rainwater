@@ -1,5 +1,36 @@
 # Autonomous Agent Changelog — Rainwater Directory
 
+## 2026-12-18 — Contractor verification: 10 records verified across 10 city hubs (RUN_ID: rw-20261218-161519-3896)
+
+### Changed
+- **Texas contractors (RW-015 continuation)**: Verified 4 contractors across 4 city hubs via official business websites and state registries:
+  - **Tye (1)**: Sievers Poly Tanks, LLC — Texas SOS file 0801434491 via OpenCorporates, PO BOX 626, Tye TX 79563
+  - **Uvalde (2)**: Sanford Water Works — official site sanfordwaterworks.com, water treatment and rain catchment since 1969, 4419 E Main St Uvalde TX 78801; Uvalco Supply — BBB profile, UOCL Investments LLC dba Uvalco Supply LLC incorporated 4/23/2018, 2521 E Main St Uvalde TX 78801
+  - **Willow Park (1)**: Rainwater Equipment LLC — Texas SOS file 0802448847, In Existence, 200 Chuckwagon Trl Willow Park TX 76087
+- **California contractors (RW-016 / RW-017 batch)**: Verified 6 contractors across 6 city hubs via official business websites and CSLB license lookup:
+  - **Alpine (1)**: Tim Guishard Enterprises — CSLB License #536469 C61/D21, Verified CLEAR, Alpine CA
+  - **Anza (1)**: Discount Water Tanks Inc — California SOS file 2598733, Active, General Corporation filed 2007-01-08
+  - **Big Bear Lake (1)**: Mountain Water Co — California SOS file 202253813289, Active, Limited-Liability Company filed 2022-12-20
+  - **Encinitas (1)**: Ecology Artisans — CSLB License #1007530, Savanna Agriculture Enterprises Inc dba Ecology Artisans, C27 Landscaping, current and active, expires 09/30/2027
+  - **Grass Valley (1)**: Merrill Precast & Supply — California corporation incorporated 2024-04-21, 12619 Loma Rica Dr Grass Valley CA 95945
+  - **Half Moon Bay (1)**: The Water Folk — official site thewaterfolk.com, rainwater catchment and greywater system installations
+- Source review pending badges removed; `LocalBusiness` schema now emitted for 63 verified records (was 53/164, now 63/164; 101 pending).
+- Updated `data/seo/opportunities.csv`: RW-015 outcome appended with 4 Texas contractors; RW-016 and RW-017 outcomes added for 6 California contractors.
+
+### Verified
+- All release gates passed:
+  - npm test: 17/17 passed
+  - Python unittest: 8/8 passed
+  - Contractor validation: 122 files, 164 records — passed
+  - Rainfall validation: 50 records — passed
+  - Build: 171 pages built / 179 HTML pages, 170 exact sitemap canonicals, 2859 internal directory links — succeeded
+  - Release verification (scripts/verify_release.py): passed: true; verified_entity_schemas 63, verified_review_schemas 5 (pre-deploy, commit 33925d5)
+- GSC analytics (Nov 19–Dec 16): 11 impressions, 0 clicks, 0% CTR, avg position 31.36 (byProperty totals reported separately from 2 partial query/page rows)
+- Plausible 30-day (Dec 18): 4 visitors, 20 pageviews, 75% bounce, 106s avg duration
+
+### Outcome
+- All release gates passed. 10 additional contractor records now emit verified `LocalBusiness` schema. Total verified: 63/164; 101 pending. Public release: pre-deploy receipt saved; push to GitHub and GitHub Pages public verification pending deploy-key authentication result.
+
 ## 2026-12-14 — Contractor verification: 10 Texas records verified across seven city hubs (RUN_ID: rainwater-cron-20261214-160606-1229)
 
 ### Changed
