@@ -1,0 +1,25 @@
+{
+  "branch": "main",
+  "checks": {
+    "canonical_pages": 179,
+    "cname_present": true,
+    "exact_sitemap_canonicals": 170,
+    "html_pages": 179,
+    "installer_pages_evidence_checked": 122,
+    "internal_directory_links_checked": 2859,
+    "production:/": 200,
+    "production:/calculator/": 200,
+    "production:/robots.txt": 200,
+    "production:/sitemap-index.xml": 200,
+    "robots_present": true,
+    "sitemap_present": true,
+    "state_policy_pages_checked": 31,
+    "verified_entity_schemas": 63,
+    "verified_review_schemas": 5
+  },
+  "commit": "ea18a226c4de10105edc47f81aaa864d7766e0a8",
+  "failures": [],
+  "generated_at": "2026-12-18T16:22:51.047338+00:00",
+  "passed": true,
+  "schema_version": 1
+}
