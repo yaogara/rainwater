@@ -1,5 +1,36 @@
 # Autonomous Agent Changelog — Rainwater Directory
 
+## 2026-12-22 — Contractor verification: 9 California contractors verified across 9 city hubs (RUN_ID: rw-20261222-20261222-162507-1818)
+
+### Changed
+- **California contractors (RW-016 / RW-017 batch)**: Verified 9 contractors across 9 city hubs via official business websites and `scripts/contractor_tool.py verify`:
+  - **Julian (1)**: Permasystems — rainwater harvesting since 2014, license #1105189 (permasystems.org)
+  - **Lancaster (1)**: Wright Tank — galvanized water storage tanks 1,100–20,000 gal, 40 years (wrighttank.com)
+  - **Lemon Grove (1)**: San Diego Drums & Totes — rain collection barrels & totes since 2012 (sddrums.com)
+  - **Los Angeles (1)**: Fire Protection Tanks — storage/potable tanks, NFPA22/AWWA/CBC2016/NSF 61 (fireprotectiontanks.com)
+  - **Napa (1)**: Napa Sonoma Water Tanks — clean water storage solutions for Napa & Sonoma counties (Facebook business profile; official site down)
+  - **Napa County (1)**: Napa Sonoma Water Tanks — same entity, second hub
+  - **Oak View (1)**: The ECO Store — rain catchment services, rain barrels (theecostore.us)
+  - **Oakland (1)**: Dig Cooperative Inc. — rainwater catchment systems since 2005 (dig.coop)
+  - **Ontario (1)**: Pumps by Design Inc. — rain harvesting service (pumpsbydesign.com)
+- Roto Dynamics (Orange, CA) reviewed but not verified: rotational molding manufacturer with no rainwater harvesting service evidence — not a directory fit (no fabrication).
+- Source review pending badges removed; `LocalBusiness` schema now emitted for 72 verified records (was 63/164, now 72/164; 92 pending).
+- Updated `data/seo/opportunities.csv`: RW-016 and RW-017 outcomes appended with the 2026-12-22 cycle (9 California contractors).
+
+### Verified
+- All release gates passed:
+  - npm test: 17/17 passed
+  - Python unittest: 8/8 passed
+  - Contractor validation: 122 files, 164 records — passed
+  - Rainfall validation: 50 records — passed
+  - Build: 171 pages built / 179 HTML pages, 170 exact sitemap canonicals, 2859 internal directory links — succeeded
+  - Release verification (scripts/verify_release.py): passed: true; verified_entity_schemas 72, verified_review_schemas 5 (pre-deploy, commit a9cd6aa)
+- GSC analytics (Nov 23–Dec 20): 13 impressions, 0 clicks, 0% CTR, avg position 38.31 (byProperty totals reported separately from 3 partial query/page rows)
+- Plausible 30-day (Dec 22): 3 visitors, 3 pageviews, 100% bounce, 0s avg duration
+
+### Outcome
+- All release gates passed. 9 additional California contractor records now emit verified `LocalBusiness` schema. Total verified: 72/164; 92 pending. Local commit created; public release pending deploy-key push result.
+
 ## 2026-12-18 — Contractor verification: 10 records verified across 10 city hubs (RUN_ID: rw-20261218-161519-3896)
 
 ### Changed
