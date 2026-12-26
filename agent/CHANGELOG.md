@@ -1,5 +1,31 @@
 # Autonomous Agent Changelog — Rainwater Directory
 
+## 2026-12-26 — Contractor verification: 4 California contractors verified across 4 city hubs (RUN_ID: rainwater-cron-20261226-164444)
+
+### Changed
+- **California contractors (RW-016 / RW-017 batch)**: Verified 4 contractors across 4 city hubs via official business websites and `scripts/contractor_tool.py verify`:
+  - **Paso Robles (1)**: A-1 Tank LLC — galvanized water storage tanks since 1984 (a1tank.com)
+  - **Rancho Cucamonga (1)**: Superior Tank — bolted & welded steel storage tanks since 1984, NSF 61/372 certified (superiortank.com)
+  - **Sacramento (1)**: Steel Core Tank — rainwater & stormwater tanks, NSF 61/NFPA22 liners (steelcoretank.com)
+  - **San Jose (1)**: Ambience Garden Design Inc — landscape & rainwater harvesting services (gardendezine.com)
+- Source review pending badges removed; `LocalBusiness` schema now emitted for 76 verified records (was 72/164, now 76/164; 88 pending).
+- Updated `data/seo/opportunities.csv`: RW-016 outcome appended with the 2026-12-26 cycle (4 California contractors).
+- Updated `agent/CURRENT_STATE.md`: verified count 72→76, pending 92→88, added 2026-12-26 cycle details.
+
+### Verified
+- All release gates passed:
+  - npm test: 17/17 passed
+  - Python unittest: 8/8 passed
+  - Contractor validation: 122 files, 164 records — passed
+  - Rainfall validation: 50 records — passed
+  - Build: 171 pages built / 179 HTML pages, 170 exact sitemap canonicals, 2859 internal directory links — succeeded
+  - Release verification (scripts/verify_release.py): passed: true; verified_entity_schemas 76, verified_review_schemas 5 (pre-deploy)
+- GSC analytics (Nov 27–Dec 24): 16 impressions, 0 clicks, 0% CTR, avg position 40.81 (byProperty totals reported separately from 4 partial query/page rows)
+- Plausible 30-day (Dec 26 snapshot): 3 visitors, 3 pageviews, 100% bounce, 0s avg duration
+
+### Outcome
+- All release gates passed. 4 additional California contractor records now emit verified `LocalBusiness` schema. Total verified: 76/164; 88 pending.
+
 ## 2026-12-22 — Contractor verification: 9 California contractors verified across 9 city hubs (RUN_ID: rw-20261222-20261222-162507-1818)
 
 ### Changed
