@@ -1,8 +1,8 @@
 ---
-title: "Rainwater vs Tap Water: Which Is Better for Plants, Cleaning, and Daily Use?"
-description: "Evidence-based comparison of rainwater vs. municipal tap water: mineral hardness, pH, chlorine/chloramine residuals, microbiology, plants, cleaning, and potable treatment."
+title: "Is Rainwater Hard or Soft? Minerals, pH, and Tap-Water Comparison"
+description: "Rainwater is usually soft and low in dissolved minerals, but roof-collected water can pick up contaminants. Compare rainwater hardness, pH, safety, and everyday uses with tap water."
 pubDate: 2025-01-07
-updatedDate: 2026-11-22
+updatedDate: 2026-12-27
 author: "Rainwater Directory Team"
 image: "/images/blog/rainwater-vs-tap-water.webp"
 imageAlt: "Comparison matrix of rainwater versus municipal tap water covering mineral hardness, pH, disinfection residuals, and safe household uses"
@@ -10,9 +10,13 @@ sourceStatus: "verified"
 sourcesReviewedAt: "2026-11-22"
 ---
 
-Rainwater and municipal tap water serve very different strengths around the home. **Rainwater is naturally soft, free of added disinfectants, and low in dissolved minerals**, making it exceptional for plants, soil health, and spot-free exterior rinsing. **Municipal tap water is continuously treated, tested, and disinfected under federal and state drinking-water standards**, making it safe straight from the faucet for drinking, cooking, and sanitation.
+**Rainwater is usually soft**, meaning it has very little dissolved calcium and magnesium compared with many municipal water supplies. Falling rain is also naturally low in dissolved minerals. But once rain lands on a roof and enters a gutter, tank, or barrel, it can collect dust, metals, bird droppings, and other contaminants—so *soft* does not mean safe to drink untreated.
 
-Choosing the right water source for each task protects both your household health and your landscape.
+**Municipal tap water** can range from soft to very hard depending on its source and treatment. It is continuously treated, tested, and disinfected under federal and state drinking-water standards, making it the appropriate default for drinking, cooking, and sanitation.
+
+## Is Rainwater Hard or Soft?
+
+Rainwater is generally classified as **soft water** because the evaporation process leaves most calcium and magnesium minerals behind. That is why clean rainwater can leave fewer scale deposits on glass, fixtures, and plant leaves than hard tap water. However, harvested roof runoff is not chemically identical to rain falling from the sky: roofing materials, storage conditions, and local air quality can change its mineral content and introduce contaminants. Use harvested rainwater as non-potable by default unless a complete treatment system and applicable local rules support potable use.
 
 ---
 

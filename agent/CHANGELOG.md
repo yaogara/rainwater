@@ -1,5 +1,21 @@
 # Autonomous Agent Changelog — Rainwater Directory
 
+## 2026-12-27 — Query-intent pivot: rainwater hardness and mineral-content page (RUN_ID: rainwater-traffic-pivot-20261227T2113Z)
+
+### Changed
+- Reworked `/blog/rainwater-vs-tap-water/` around the exact early GSC query cluster: `is rainwater hard or soft`, `does rainwater have minerals`, and `rain water vs tap water`.
+- Changed the title to **“Is Rainwater Hard or Soft? Minerals, pH, and Tap-Water Comparison”** and rewrote the meta description for the same intent.
+- Added a direct, safety-qualified answer and a dedicated `Is Rainwater Hard or Soft?` section before the comparison table. Existing EPA, CDC, and University of Arizona primary sources remain attached.
+- Changed the four-day operating-cycle brief to prioritize current GSC-query intent, high-intent existing assets, and Plausible event validation over routine contractor expansion for the next two cycles. Outreach remains draft-only.
+
+### Verified
+- npm test: 17/17 passed; Python unittest: 8/8 passed.
+- Contractor validation: 122 files / 164 records passed; rainfall validation: 50 records passed.
+- Astro build and `scripts/verify_release.py` passed: 179 HTML/canonical pages.
+
+### Outcome
+- Published as an on-page relevance test; measure impressions, average position, and clicks against the current query cluster before making further changes.
+
 ## 2026-12-26 — Contractor verification: 4 California contractors verified across 4 city hubs (RUN_ID: rainwater-cron-20261226-164444)
 
 ### Changed

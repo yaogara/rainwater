@@ -1,10 +1,11 @@
 # Current Project State — Rainwater Directory
-**Last Updated**: December 22, 2026
+**Last Updated**: December 27, 2026
 **Production Domain**: [https://rainwaterdirectory.com/](https://rainwaterdirectory.com/)
 
 ## Production and measurement
 
 - Latest deployment `2bfcb0a` (Dec 6, contractor verification) is live on production. All release gates passed; public verification confirms HTTP 200 on `/`, `/calculator/`, `/sitemap-index.xml`, and `/robots.txt`. A 2026-12-14 contractor-verification commit, the 2026-12-18 contractor-verification commit, and this 2026-12-22 contractor-verification commit all pass all pre-deploy gates locally and await push via the registered deploy key.
+- **Traffic-growth pivot (Dec 27):** GSC finalized Nov 28–Dec 25 at 17 impressions, 0 clicks, and average position 42.94. The early query cluster for `/blog/rainwater-vs-tap-water/` is `is rainwater hard or soft`, `does rainwater have minerals`, and `rain water vs tap water` (positions 59–91 in sparse rows). The page title, description, opening answer, and heading now align with this intent. The next two four-day cycles prioritize query-intent improvements, calculator/tank-sizing and legality assets, and intent-event validation over routine contractor expansion.
 - Finalized GSC **byProperty** data for November 23–December 20, 2026: **13 impressions, 0 clicks, 0% CTR, average position 38.31**; 3 query/page detail rows. Property totals are reported separately from partial query/page rows, which are not extrapolated as traffic.
 - Plausible latest 30-day summary (Dec 22 snapshot): **3 visitors, 3 pageviews, 100% bounce rate, 0s average visit duration**. Zero custom intent events (installer clicks, calculator completions, equipment guide visits) recorded in current window.
 - Eight Astro redirect routes (2 legacy blog redirects + 6 cleaned-up malformed city redirects) are static HTTP 200 pages with meta refresh and `noindex` canonicals. They must not be reported as server-side 301 redirects.
