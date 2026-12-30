@@ -2,6 +2,12 @@
 
 `data/seo/opportunities.csv` is the single executable queue. This page explains how to select its next item; update the CSV status, evidence, and outcome after each four-day cycle.
 
+## 2026-12-30 cycle record
+- **Selection evidence (GSC, Dec 1–28):** 19 impressions, 0 clicks, avg position 46.26; all 6 query/page rows target `/blog/rainwater-vs-tap-water/` — `does rain water contain minerals` (1, pos 65), `does rainwater have minerals` (1, pos 77), `is rain water hard or soft` (2, pos 88), `is rain water hard or soft water` (1, pos 91), `is rain water hard water` (2, pos 85), `rain water vs tap water` (1, pos 59). Sole URL with real GSC impressions in the window.
+- **Change shipped:** FAQ section + `FAQPage` schema matching the exact query formulations, commit `11af1f8`, release gates passed, production verified (HTTP 200 on `/`, `/calculator/`, `/robots.txt`, `/sitemap-index.xml`; remote SHA matches local HEAD).
+- **Not acted on (no GSC evidence in window):** calculator/tank-sizing intent (`/calculator/`), legality queries (`/blog/is-it-illegal-to-collect-rainwater-state-by-state/`). RW-001 (`/calculator/`, `rainwater collection calculator`) remains priority 1 in the CSV but awaits impression evidence before expansion per the evidence-only rule.
+- **Plausible intent events:** implementation verified by code inspection (`calculator_completion`, `calculator_print`, `calculator_installer_next_step`, `equipment_guide_visit`); zero events in the 3-visit window reflect no usage, not an implementation gap. No code fix required.
+
 ## Measured baseline, September 12–October 9, 2026
 
 - Finalized GSC **byProperty** totals: **94 impressions, 1 click, 1.0638% CTR, average position 39.2872**. The one click appears on the page-only `/states/illinois/` row (one impression, position 12), consistent with Plausible's one Google visitor.

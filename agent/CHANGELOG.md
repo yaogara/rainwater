@@ -1,5 +1,20 @@
 # Autonomous Agent Changelog — Rainwater Directory
 
+## 2026-12-30 — Query-intent FAQ/schema update on rainwater-vs-tap-water (RUN_ID: rainwater-cron-20261230-1655utc)
+
+### Changed
+- Added FAQ section to `/blog/rainwater-vs-tap-water/` with exact GSC query formulations: "Does rainwater have minerals?", "Is rain water hard or soft?", "Is rain water hard water?", "Rain water vs tap water: which is better?"; added `FAQPage` JSON-LD schema; bumped `updatedDate` to 2026-12-30. Page targets all six Dec 1–28 GSC query/page rows (8 summed impressions; positions 59–91). Title, description, opening answer, and heading were previously aligned (Dec 27).
+- Reviewed Plausible custom-event implementation: `calculator_completion`, `calculator_print` (RainwaterPlanner.astro) and `calculator_installer_next_step`, `equipment_guide_visit` (BaseLayout.astro global `[data-event]` delegation) are wired; zero events recorded in the 3-visitor window reflect no usage, not an implementation gap.
+
+### Verified
+- npm test: 17/17 passed; Python unittest: 8/8 passed.
+- Contractor validation: 122 files / 164 records passed; rainfall validation: 50 records passed.
+- Astro build and `scripts/verify_release.py` passed: 179 HTML/canonical pages; release receipt saved.
+- Production verification (`verify_release.py --production`): passed: true; HTTP 200 on `/`, `/calculator/`, `/robots.txt`, `/sitemap-index.xml`; remote SHA `11af1f8` matches local HEAD.
+
+### Outcome
+- Published as an on-page relevance test; measure impressions, average position, and clicks against the query cluster before making further changes. Calculator/tank-sizing and legality queries show no GSC impressions in the current window and are not expanded this cycle per the evidence-only rule.
+
 ## 2026-12-27 — Query-intent pivot: rainwater hardness and mineral-content page (RUN_ID: rainwater-traffic-pivot-20261227T2113Z)
 
 ### Changed
