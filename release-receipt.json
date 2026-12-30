@@ -13,9 +13,9 @@
     "verified_entity_schemas": 76,
     "verified_review_schemas": 5
   },
-  "commit": "0694b16f4d74e8a6b3a581e96d505a204b0efa21",
+  "commit": "5b176b5517c189d98245b04d06f662c24631e28a",
   "failures": [],
-  "generated_at": "2026-12-27T21:21:35.869499+00:00",
+  "generated_at": "2026-12-30T16:59:41.558272+00:00",
   "passed": true,
   "schema_version": 1
 }
